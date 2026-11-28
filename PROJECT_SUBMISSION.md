@@ -14,13 +14,22 @@
 - **Problem statement: People often forget or delay their regular meals due to busy schedules. There is also a need for a simple interactive system that reminds users about mealtimes and performs a small automated task in response to receiving food.**
 - **Proposed solution: The Food Tax Robot is an Arduino-based interactive robot that reminds users about mealtimes using a buzzer and OLED display. It detects food placed in a collection basket using an ultrasonic sensor and automatically operates a conveyor mechanism to transfer the food into another basket.**
 - **Who benefits from this project?**
-**- People who need regular reminders for meals.
+- People who need regular reminders for meals.
 - Students and individuals with busy schedules.
-- Beginners interested in learning about automation, sensors and robotics.**
+- Beginners interested in learning about automation, sensors and robotics.
 
 ## 3. Technical details
 
-- **Hardware / components used:**
+- **Hardware / components used:
+- Arduino Nano (ATmega328P)
+- HC-SR04 Ultrasonic Sensor
+- 0.96-inch OLED Display
+- Passive Buzzer
+- TB6612FNG Motor Driver
+- Small Brushed DC Toy Motor
+- External Motor Power Supply
+- Conveyor Belt and Rollers
+- Connecting Wires and Cardboard Structure**
 - **Software / programming languages / frameworks used:**
 - **Sensors, boards, or modules used:**
 - **Communication protocols / connectivity (if any):**
