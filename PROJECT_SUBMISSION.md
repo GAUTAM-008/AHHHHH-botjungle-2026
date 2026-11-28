@@ -3,17 +3,17 @@
 ## 1. Team details
 
 - **Team name:**
-- **Team leader:**
-- **Team members:**
-- **College / institution:**
-- **Contact email or phone (team leader):**
+- **Team leader: Gautam K S**
+- **Team members: Gautam K S**
+- **College / institution: Government Engineering College Thrissur**
+- **Contact email or phone (team leader): 8086625075**
 
 ## 2. Project overview
 
-- **Project title:**
-- **Problem statement:**
-- **Proposed solution:**
-- **Who benefits from this project?**
+- **Project title: Food Tax Robot**
+- **Problem statement: People often forget or delay their regular meals due to busy schedules. There is also a need for a simple interactive system that reminds users about mealtimes and performs a small automated task in response to receiving food.**
+- **Proposed solution: The Food Tax Robot is an Arduino-based interactive robot that reminds users about mealtimes using a buzzer and OLED display. It detects food placed in a collection basket using an ultrasonic sensor and automatically operates a conveyor mechanism to transfer the food into another basket.**
+- **Who benefits from this project? **
 
 ## 3. Technical details
 
