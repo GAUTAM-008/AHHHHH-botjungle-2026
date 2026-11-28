@@ -12,7 +12,7 @@
 
 - **Project title: Food Tax Robot**
 - **Problem statement: People often forget or delay their regular meals due to busy schedules. There is also a need for a simple interactive system that reminds users about mealtimes and performs a small automated task in response to receiving food.**
-- **Proposed solution: The Food Tax Robot is an Arduino-based interactive robot that reminds users about mealtimes using a buzzer and OLED display. It detects food placed in a collection basket using an ultrasonic sensor and automatically operates a conveyor mechanism to transfer the food into another basket.**
+- **Proposed solution: Food Tax Robot is a stupid way of solving this issue. In short its a pet robot which loves to sleep, and demands food at sharp time intervals , gets angry if dosent get food on time and is happy when finally it gets what it needs. Basically an Arduino-based interactive robot that reminds users about mealtimes using a buzzer and OLED display. It detects food placed in a conveyer belt using an ultrasonic sensor and automatically operates a conveyor mechanism to transfer the food into another basket.**
 - **Who benefits from this project?**
 - People who need regular reminders for meals.
 - Students and individuals with busy schedules.
@@ -21,7 +21,7 @@
 ## 3. Technical details
 
 - **Hardware / components used:**
-- Arduino Nano (ATmega328P)
+- Arduino Nano
 - HC-SR04 Ultrasonic Sensor
 - 0.96-inch OLED Display
 - Passive Buzzer
@@ -50,16 +50,12 @@
 
 ## 4. Implementation
 
-Explain how your project works. Include the main steps, architecture, and important design decisions.
+The Arduino Nano acts as the main controller of the Food Tax Robot. When a scheduled mealtime arrives, the OLED displays an angry face and the buzzer sounds to demand food. The HC-SR04 ultrasonic sensor continuously checks for food in the conveyer belt and detects it when an object comes within 10 cm for three consecutive readings. Once food is detected, the buzzer stops and the OLED displays a happy face. The robot then waits before activating the TB6612FNG motor driver, which powers the DC motor using an external supply. The motor rotates the conveyor belt for 4 seconds, transferring the food from the conveyer belt to the basket. Finally, the motor stops, the OLED displays a thank-you message, and the robot returns to standby mode until the next scheduled mealtime.
 
-The Arduino Nano acts as the main controller of the Food Tax Robot. When a scheduled mealtime arrives, the OLED displays an angry face and the buzzer sounds to demand food. The HC-SR04 ultrasonic sensor continuously checks for food in the collection basket and detects it when an object comes within 10 cm for three consecutive readings. Once food is detected, the buzzer stops and the OLED displays a happy face. The robot then waits for 10 seconds before activating the TB6612FNG motor driver, which powers the DC motor using an external supply. The motor rotates the conveyor belt for 2 seconds, transferring the food from the first basket to the second basket. Finally, the motor stops, the OLED displays a thank-you message, and the robot returns to standby mode until the next scheduled mealtime.
-
-For demonstration purposes, the meal schedule is simulated using the Arduino millis() function, with breakfast at 30 seconds, lunch at 2 minutes and dinner at 4 minutes after startup.
+For demonstration purposes, the meal schedule is simulated using the Arduino millis() function, with breakfast at 15 seconds, lunch at 45 seconds and dinner at 75 seconds after startup.
 
 
 ## 5. Setup and usage
-
-List the requirements and step-by-step instructions needed to build, install, run, or test the project.
 
 - Arduino Nano
 - HC-SR04 sensor
@@ -90,12 +86,10 @@ List the requirements and step-by-step instructions needed to build, install, ru
 ## 7. Challenges and future improvements
 
 - **Challenges faced:**
-- Interfacing multiple components with the Arduino Nano.
 - Detecting food reliably using an ultrasonic sensor.
 - Controlling a small DC motor through the motor driver.
 - Designing a lightweight and functional conveyor mechanism.
 - **How you addressed them:**
-- Used separate modules for sensing, display and motor control.
 - Implemented consecutive sensor readings to reduce false food detection.
 - Used the TB6612FNG motor driver to control the conveyor motor.
 - Used a simple cardboard-based conveyor structure for prototyping.
@@ -109,14 +103,15 @@ List the requirements and step-by-step instructions needed to build, install, ru
 
 ## 8. Credits and references
 
-List tutorials, libraries, datasets, open-source projects, and other resources used.
-
-- Arduino official documentation – https://docs.arduino.cc/
-- Adafruit GFX Library – https://github.com/adafruit/Adafruit-GFX-Library
-- Adafruit SSD1306 Library – https://github.com/adafruit/Adafruit_SSD1306
+- Arduino official documentation – https://docs.arduino.cc/hardware/nano-xl-link/
+- Adafruit GFX Library
+- Adafruit SSD1306 Library.
 - Arduino Wire Library documentation.
 - TB6612FNG motor driver datasheet.
 - HC-SR04 ultrasonic sensor documentation.
+- For perfecting the code used Claude AI
+- For getting an idea of the appropriate components used and to bring it to life, used ChatGPT
+- OLED Animation - https://circuitdigest.com/microcontroller-projects/arduino-oled-eyes-animation-for-robotics-projects
 
 ## 9. Declaration
 
