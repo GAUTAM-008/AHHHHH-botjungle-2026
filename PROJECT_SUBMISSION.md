@@ -26,10 +26,11 @@
 - 0.96-inch OLED Display
 - Passive Buzzer
 - TB6612FNG Motor Driver
-- Small Brushed DC Toy Motor
-- External Motor Power Supply
-- Conveyor Belt and Rollers
+- 6 V N20 Motor 
+- External Motor Power Supply (9V battery)
+- Conveyor Belt (Made using cardboard)
 - Connecting Wires and Cardboard Structure
+- MB102 Module
 - **Software / programming languages / frameworks used:**
 - Arduino IDE 1.8.19
 - Embedded C/C++ (Arduino programming)
