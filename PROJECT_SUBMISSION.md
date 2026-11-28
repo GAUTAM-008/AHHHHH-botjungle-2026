@@ -2,7 +2,7 @@
 
 ## 1. Team details
 
-- **Team name:**
+- **Team name: AHHHHH**
 - **Team leader: Gautam K S**
 - **Team members: Gautam K S**
 - **College / institution: Government Engineering College Thrissur**
